@@ -88,8 +88,7 @@ Users enter passenger details into the Streamlit interface and click the **Predi
 9. Online Deployment
 The application is deployed using Streamlit Community Cloud.
 
-**Live App:** Add your Streamlit deployment URL here.
-
+Live App: [URL](https://titanic-survival-prediction-himanshu-ik9cazkb2lapwhka3uwt79.streamlit.app/)
 10. Conclusion
 This project demonstrates the complete Machine Learning workflow, including data preprocessing, model training, hyperparameter tuning, performance evaluation, and deployment. It provides an interactive web application for predicting Titanic passenger survival.
 
